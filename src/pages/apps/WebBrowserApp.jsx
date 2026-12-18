@@ -1,7 +1,7 @@
 import { useState } from 'react';
 
 export default function WebBrowserApp({ app }) {
-  const homeUrl = 'https://bizapp01.hkbh.org.hk/HKBHIntranet/Home/Index';
+  const homeUrl = 'https://';
   const [urlInput, setUrlInput] = useState(homeUrl);
   const [currentUrl, setCurrentUrl] = useState(homeUrl);
 
